@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  body { font-family: system-ui, sans-serif; }
+}
+
+@layer utilities {
+  .bit-cell {
+    transition: background-color 0.12s ease, outline 0.08s ease;
+  }
+}
